@@ -1,0 +1,42 @@
+{
+  "name": "opencode-go-auth",
+  "version": "0.1.0",
+  "description": "OpenCode Go provider plugin for magpie (and OpenCode): your OpenCode Go coding-plan models, live model list, session header and 5-hour / weekly / monthly usage windows.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./index.mjs": "./index.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "opencode-go",
+    "magpie",
+    "magpie-plugin"
+  ],
+  "license": "MIT",
+  "author": "ailisi787",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ailisi787/opencode-go-auth.git"
+  },
+  "homepage": "https://github.com/ailisi787/opencode-go-auth#readme",
+  "bugs": {
+    "url": "https://github.com/ailisi787/opencode-go-auth/issues"
+  },
+  "magpie": {
+    "name": "OpenCode Go",
+    "summary": {
+      "en": "OpenCode Go coding-plan models with your Go API key: live model list, session header, 5-hour / weekly / monthly usage windows.",
+      "zh": "用 OpenCode Go API key 接入 Go 订阅：实时模型列表、会话请求头、5 小时/周/月用量窗口。"
+    },
+    "maxConcurrency": 4
+  }
+}
